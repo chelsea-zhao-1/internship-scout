@@ -1,9 +1,9 @@
 {
-  "last_checked": "2026-11-28T18:41:23Z",
+  "last_checked": "2026-11-29T19:00:15Z",
   "last_status": "fetch_error",
   "sources": {
     "anduril": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "5261731007": {
           "title": "2027 Brand Marketing Intern",
@@ -313,7 +313,7 @@
       "roles": {}
     },
     "cloudflare": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "8383449": {
           "title": "People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)",
@@ -367,7 +367,7 @@
       }
     },
     "coinbase": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "8175363": {
           "title": "Acceleration Programs Intern",
@@ -533,23 +533,23 @@
       }
     },
     "disney": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "galaxy_digital": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "jane_street": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "kalshi": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "ramp": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "b39ceb08-a0a7-4f8b-a760-2fb88e209956": {
           "title": "Applied Scientist Intern",
@@ -596,7 +596,7 @@
       }
     },
     "robinhood": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "8357464": {
           "title": "Corporate Finance Intern (Summer 2027)",
@@ -622,7 +622,7 @@
       }
     },
     "securitize": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "4514629009": {
           "title": "Product Intern",
@@ -634,7 +634,7 @@
       }
     },
     "stripe": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "8194287": {
           "title": "Data Analyst, Intern",
@@ -772,7 +772,7 @@
       }
     },
     "worldquant": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "4069460006": {
           "title": "Data Science Intern",
@@ -791,7 +791,7 @@
       }
     },
     "airbnb": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "8376045": {
           "title": "Brand Marketing Intern, France",
@@ -852,7 +852,7 @@
       }
     },
     "aquatic_capital_management": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "8489186002": {
           "title": "Quantitative Researcher, Intern (Summer 2027) ",
@@ -871,7 +871,7 @@
       }
     },
     "datadog": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "8181440": {
           "title": "Applied Science Intern",
@@ -911,11 +911,11 @@
       }
     },
     "flexport": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "walleye_capital": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "4676334006": {
           "title": "Equity Volatility Quant Researcher Intern (Summer 2027)",
@@ -927,7 +927,7 @@
       }
     },
     "binance_us": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "blackrock": {
@@ -972,7 +972,7 @@
       "roles": {}
     },
     "ellipsis_labs": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "02136b22-35b1-4b3d-8bef-567c3380a849": {
           "title": "Software Engineer - 2027 Interns",
@@ -992,7 +992,7 @@
       "roles": {}
     },
     "notion": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {
         "3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c": {
           "title": "Software Engineer Intern (Summer 2027)",
@@ -1036,19 +1036,19 @@
       "roles": {}
     },
     "phantom": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "plaid": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "polymarket": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "rain": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "raymond_james": {
@@ -1064,12 +1064,20 @@
       }
     },
     "replit": {
-      "last_checked": "2026-11-28T18:41:16Z",
+      "last_checked": "2026-11-29T19:00:03Z",
       "roles": {}
     },
     "visa": {
-      "last_checked": "2026-11-15T17:33:57Z",
-      "roles": {}
+      "last_checked": "2026-11-29T19:00:03Z",
+      "roles": {
+        "/job/DE---Frankfurt-Germany/Portfolio-optimization-Intern_REF089913W-1": {
+          "title": "Portfolio optimization Intern",
+          "location": "DE - Frankfurt, Germany",
+          "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/DE---Frankfurt-Germany/Portfolio-optimization-Intern_REF089913W-1",
+          "updated_at": "Posted 3 Days Ago",
+          "first_seen": "2026-11-29T19:00:03Z"
+        }
+      }
     }
   }
 }
