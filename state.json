@@ -1,330 +1,302 @@
 {
-  "last_checked": "2026-12-03T13:06:52Z",
+  "last_checked": "2026-12-04T19:36:21Z",
   "last_status": "fetch_error",
   "sources": {
     "anduril": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "5261731007": {
           "title": "2027 Brand Marketing Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-14T16:51:09Z"
         },
         "5271672007": {
           "title": "2027 Business Operations Engineer Intern",
           "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271672007?gh_jid=5271672007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-22T15:47:26Z"
         },
         "5271826007": {
           "title": "2027 Business Operations Intern - Connected Warfare",
-          "location": "Costa Mesa, California, United States; Seattle, Washington, United States",
+          "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T17:05:56-05:00",
           "first_seen": "2026-10-22T15:47:26Z"
         },
         "5300647007": {
           "title": "2027 Business Systems Engineer Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007",
-          "updated_at": "2026-11-18T13:46:35-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-19T19:21:15Z"
         },
         "5275848007": {
           "title": "2027 Business Systems Engineer Intern - AES",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
-          "updated_at": "2026-11-30T12:54:57-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-30T23:55:32Z"
         },
         "5296825007": {
           "title": "2027 Deployment Operations Intern",
           "location": "Quincy, Massachusetts, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296825007?gh_jid=5296825007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-19T19:21:15Z"
         },
         "5312278007": {
           "title": "2027 Division Operations Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312278007?gh_jid=5312278007",
-          "updated_at": "2026-11-30T17:13:11-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-30T23:55:32Z"
         },
         "5148101007": {
           "title": "2027 Electrical Engineer Intern",
           "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-06-28T15:54:16Z"
         },
         "5302147007": {
           "title": "2027 Engineering Systems Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5302147007?gh_jid=5302147007",
-          "updated_at": "2026-11-19T12:18:04-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-19T19:21:15Z"
         },
         "5268689007": {
           "title": "2027 Field Test Engineer Intern",
           "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-20T15:33:24Z"
         },
         "5269977007": {
           "title": "2027 Finance Data Analyst Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269977007?gh_jid=5269977007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-21T15:49:46Z"
         },
         "5265158007": {
           "title": "2027 Firmware Engineer Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-14T15:42:22Z"
-        },
-        "5239083007": {
-          "title": "2027 Flight Software Engineer Intern",
-          "location": "Costa Mesa, California, United States",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
-          "first_seen": "2026-09-16T15:20:09Z"
         },
         "5257709007": {
           "title": "2027 Flight Test Engineer Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-15T15:29:58Z"
         },
         "5268736007": {
           "title": "2027 Guidance, Navigation, & Control Engineer Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268736007?gh_jid=5268736007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-20T15:33:24Z"
         },
         "5255593007": {
           "title": "2027 Industrial Engineer Intern",
           "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255593007?gh_jid=5255593007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-03T15:03:10Z"
         },
         "5289632007": {
           "title": "2027 Industrial Equipment Maintenance Intern",
           "location": "Ashville, Ohio, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5289632007?gh_jid=5289632007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-16T20:48:47Z"
         },
         "5278662007": {
           "title": "2027 Library Science Intern",
           "location": "Santa Ana, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5278662007?gh_jid=5278662007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-29T17:18:51Z"
         },
         "5268752007": {
           "title": "2027 Low Observables Engineer Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268752007?gh_jid=5268752007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-20T15:33:24Z"
         },
         "5274037007": {
           "title": "2027 Machine Learning Engineer Intern",
           "location": "Santa Ana, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
-          "updated_at": "2026-11-17T14:17:45-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-19T19:21:15Z"
         },
         "5153218007": {
           "title": "2027 Manufacturing Engineer Intern",
           "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Seattle, Washington, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-06-28T15:54:16Z"
         },
         "5153187007": {
           "title": "2027 Mechanical Engineer Intern",
           "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5153187007?gh_jid=5153187007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-06-28T15:54:16Z"
         },
         "5297134007": {
           "title": "2027 Mission Operations Engineer Intern",
           "location": "Honolulu, Hawaii, United States; Washington, District of Columbia, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-19T19:21:15Z"
         },
         "5313298007": {
           "title": "2027 Optical Engineer Intern",
           "location": "Boulder, Colorado, United States; Waltham, Massachusetts, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007",
-          "updated_at": "2026-12-01T14:49:35-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-12-02T08:29:12Z"
         },
         "5291546007": {
           "title": "2027 Optical Payload Engineer Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291546007?gh_jid=5291546007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-11T18:23:23Z"
         },
         "5273039007": {
           "title": "2027 Product Data Quality Co-op",
           "location": "Santa Ana, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5273039007?gh_jid=5273039007",
-          "updated_at": "2026-11-17T14:13:34-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-19T19:21:15Z"
         },
         "5265097007": {
           "title": "2027 Product Designer Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-14T15:42:22Z"
         },
         "5261735007": {
           "title": "2027 Product Marketing Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261735007?gh_jid=5261735007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-16T20:48:47Z"
         },
         "5271285007": {
           "title": "2027 Product Sourcing Engineer Intern",
           "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-22T15:47:26Z"
         },
         "5257674007": {
           "title": "2027 Quality & Test Engineer Intern",
           "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-06T17:02:43Z"
         },
         "5257682007": {
           "title": "2027 Reliability Engineer Intern",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257682007?gh_jid=5257682007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-06T17:02:43Z"
         },
         "5148079007": {
           "title": "2027 Software Engineer Intern",
           "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-06-28T15:54:16Z"
         },
         "5255827007": {
           "title": "2027 Supply Chain Intern",
           "location": "Costa Mesa, California, United States; Fort Collins, Colorado, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States; Waltham, Massachusetts, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-03T15:03:10Z"
         },
         "5257690007": {
           "title": "2027 Systems Engineer Intern",
           "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-06T17:02:43Z"
         },
         "5268864007": {
           "title": "2027 Technical Program Manager Intern",
           "location": "Costa Mesa, California, United States; Honolulu, Hawaii, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268864007?gh_jid=5268864007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-20T15:33:24Z"
         },
         "5280611007": {
           "title": "Fall 2027 Manufacturing Engineer Co-op",
           "location": "Ashville, Ohio, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5280611007?gh_jid=5280611007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-31T15:57:00Z"
         },
         "5271686007": {
           "title": "Winter 2027 Business Operations Engineer Co-op",
           "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271686007?gh_jid=5271686007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-22T15:47:26Z"
         },
         "5236565007": {
           "title": "Winter 2027 Electrical Engineer Co-op",
           "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236565007?gh_jid=5236565007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-09-16T15:20:09Z"
         },
         "5236589007": {
           "title": "Winter 2027 Manufacturing Engineer Co-op",
           "location": "Ashville, Ohio, United States; Lexington, Massachusetts, United States; Quincy, Massachusetts, United States; Quonset, Rhode Island, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236589007?gh_jid=5236589007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-09-16T15:20:09Z"
         },
         "5257571007": {
           "title": "Winter 2027 Quality & Test Engineer Co-op",
           "location": "Ashville, Ohio, United States; Santa Ana, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257571007?gh_jid=5257571007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
-          "first_seen": "2026-10-06T17:02:43Z"
-        },
-        "5257693007": {
-          "title": "Winter 2027 Reliability Engineer Co-op",
-          "location": "Costa Mesa, California, United States",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257693007?gh_jid=5257693007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-10-06T17:02:43Z"
         },
         "5236563007": {
           "title": "Winter 2027 Software Engineer Co-op",
           "location": "Quincy, Massachusetts, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
-          "first_seen": "2026-09-16T15:20:09Z"
-        },
-        "5236592007": {
-          "title": "Winter 2027 Supply Chain Analyst Co-op",
-          "location": "Quincy, Massachusetts, United States",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236592007?gh_jid=5236592007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-09-16T15:20:09Z"
         },
         "5236599007": {
           "title": "Winter 2027 Systems Engineer Co-op",
           "location": "Quincy, Massachusetts, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
-          "first_seen": "2026-09-16T15:20:09Z"
-        },
-        "5236571007": {
-          "title": "Winter 2027 Technical Program Management Co-op",
-          "location": "Washington, District of Columbia, United States",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236571007?gh_jid=5236571007",
-          "updated_at": "2026-11-16T21:23:01-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-09-16T15:20:09Z"
         },
         "5236583007": {
           "title": "Winter 2027 Test & Evaluation Engineer Co-op",
           "location": "Costa Mesa, California, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236583007?gh_jid=5236583007",
-          "updated_at": "2026-11-23T14:55:03-05:00",
+          "updated_at": "2026-12-03T13:44:45-05:00",
           "first_seen": "2026-11-23T22:27:10Z"
         }
       }
@@ -334,61 +306,61 @@
       "roles": {}
     },
     "cloudflare": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "8383449": {
           "title": "People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)",
           "location": "In-Office",
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449",
-          "updated_at": "2026-11-17T06:48:04-05:00",
+          "updated_at": "2026-12-04T14:24:15-05:00",
           "first_seen": "2026-11-17T19:38:04Z"
         },
         "8274790": {
           "title": "Product Manager Intern (2027) - Austin, TX",
           "location": "In-Office",
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790",
-          "updated_at": "2026-11-09T19:03:42-05:00",
+          "updated_at": "2026-12-04T14:24:15-05:00",
           "first_seen": "2026-10-29T17:18:51Z"
         },
         "8332008": {
           "title": "Product Manager Intern (2027) - Lisbon, PT",
           "location": "In-Office",
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008",
-          "updated_at": "2026-11-09T19:03:42-05:00",
+          "updated_at": "2026-12-04T14:24:15-05:00",
           "first_seen": "2026-10-29T17:18:51Z"
         },
         "8328914": {
           "title": "Product Manager Intern (2027) - London, UK",
           "location": "In-Office",
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914",
-          "updated_at": "2026-11-09T19:03:42-05:00",
+          "updated_at": "2026-12-04T14:24:15-05:00",
           "first_seen": "2026-10-29T17:18:51Z"
         },
         "8245197": {
           "title": "Software Engineer Intern (2027)",
           "location": "In-Office",
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
-          "updated_at": "2026-11-09T19:03:42-05:00",
+          "updated_at": "2026-12-04T14:24:15-05:00",
           "first_seen": "2026-10-06T17:02:43Z"
         },
         "8199958": {
           "title": "Software Engineer Intern (2027) - Austin, TX",
           "location": "In-Office",
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
-          "updated_at": "2026-11-09T19:03:42-05:00",
+          "updated_at": "2026-12-04T14:24:15-05:00",
           "first_seen": "2026-09-29T16:47:49Z"
         },
         "8245211": {
           "title": "Software Engineer Intern (2027) - London, UK",
           "location": "In-Office",
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
-          "updated_at": "2026-11-09T19:03:42-05:00",
+          "updated_at": "2026-12-04T14:24:15-05:00",
           "first_seen": "2026-10-06T17:02:43Z"
         }
       }
     },
     "coinbase": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "8175363": {
           "title": "Acceleration Programs Intern",
@@ -423,13 +395,6 @@
           "location": "Hybrid - New York, NY",
           "url": "https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366",
           "updated_at": "2026-11-19T17:47:05-05:00",
-          "first_seen": "2026-09-09T15:01:12Z"
-        },
-        "8175369": {
-          "title": "Credit Risk Intern",
-          "location": "Hybrid - New York, NY",
-          "url": "https://www.coinbase.com/careers/positions/8175369?gh_jid=8175369",
-          "updated_at": "2026-10-30T10:57:05-04:00",
           "first_seen": "2026-09-09T15:01:12Z"
         },
         "8175429": {
@@ -554,23 +519,23 @@
       }
     },
     "disney": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "galaxy_digital": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "jane_street": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "kalshi": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "ramp": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "b39ceb08-a0a7-4f8b-a760-2fb88e209956": {
           "title": "Applied Scientist Intern",
@@ -617,7 +582,7 @@
       }
     },
     "robinhood": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "8417892": {
           "title": "Capital Markets Intern (Summer 2027)",
@@ -769,7 +734,7 @@
       }
     },
     "securitize": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "4514629009": {
           "title": "Product Intern",
@@ -781,7 +746,7 @@
       }
     },
     "stripe": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "8194287": {
           "title": "Data Analyst, Intern",
@@ -818,13 +783,6 @@
           "updated_at": "2026-11-19T12:10:04-05:00",
           "first_seen": "2026-09-23T15:17:39Z"
         },
-        "8333074": {
-          "title": "Master's Machine Learning Engineer, Intern",
-          "location": "San Francisco, New York City, Seattle",
-          "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-          "updated_at": "2026-11-19T12:12:30-05:00",
-          "first_seen": "2026-10-30T16:56:44Z"
-        },
         "8333122": {
           "title": "Master's Machine Learning Engineer, Intern",
           "location": "Toronto",
@@ -832,12 +790,12 @@
           "updated_at": "2026-11-19T12:10:19-05:00",
           "first_seen": "2026-10-30T16:56:44Z"
         },
-        "8194283": {
-          "title": "PhD Data Scientist, Intern",
-          "location": "New York, Seattle, South San Francisco HQ",
-          "url": "https://stripe.com/jobs/search?gh_jid=8194283",
-          "updated_at": "2026-11-19T12:12:26-05:00",
-          "first_seen": "2026-11-11T18:23:23Z"
+        "8333074": {
+          "title": "Master's Machine Learning Engineer, Intern",
+          "location": "San Francisco, New York City, Seattle",
+          "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+          "updated_at": "2026-11-19T12:12:30-05:00",
+          "first_seen": "2026-10-30T16:56:44Z"
         },
         "8194285": {
           "title": "PhD Data Scientist, Intern",
@@ -845,6 +803,13 @@
           "url": "https://stripe.com/jobs/search?gh_jid=8194285",
           "updated_at": "2026-11-19T12:10:05-05:00",
           "first_seen": "2026-10-01T17:16:38Z"
+        },
+        "8194283": {
+          "title": "PhD Data Scientist, Intern",
+          "location": "New York, Seattle, South San Francisco HQ",
+          "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+          "updated_at": "2026-11-19T12:12:26-05:00",
+          "first_seen": "2026-11-11T18:23:23Z"
         },
         "8328662": {
           "title": "PhD Machine Learning Engineer, Intern",
@@ -860,18 +825,18 @@
           "updated_at": "2026-11-19T12:10:19-05:00",
           "first_seen": "2026-10-30T16:56:44Z"
         },
-        "8332683": {
-          "title": "Product Design Intern",
-          "location": "Toronto",
-          "url": "https://stripe.com/jobs/search?gh_jid=8332683",
-          "updated_at": "2026-11-19T12:10:20-05:00",
-          "first_seen": "2026-11-06T17:48:29Z"
-        },
         "8332681": {
           "title": "Product Design Intern",
           "location": "San Francisco, Seattle, New York City",
           "url": "https://stripe.com/jobs/search?gh_jid=8332681",
           "updated_at": "2026-11-23T16:33:57-05:00",
+          "first_seen": "2026-11-06T17:48:29Z"
+        },
+        "8332683": {
+          "title": "Product Design Intern",
+          "location": "Toronto",
+          "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+          "updated_at": "2026-11-19T12:10:20-05:00",
           "first_seen": "2026-11-06T17:48:29Z"
         },
         "8130867": {
@@ -919,7 +884,7 @@
       }
     },
     "worldquant": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "4069460006": {
           "title": "Data Science Intern",
@@ -938,7 +903,7 @@
       }
     },
     "airbnb": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "8376045": {
           "title": "Brand Marketing Intern, France",
@@ -1006,7 +971,7 @@
       }
     },
     "aquatic_capital_management": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "8489186002": {
           "title": "Quantitative Researcher, Intern (Summer 2027) ",
@@ -1014,31 +979,17 @@
           "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489186002",
           "updated_at": "2026-07-29T14:40:32-04:00",
           "first_seen": "2026-07-25T12:02:17Z"
-        },
-        "8489233002": {
-          "title": "Software Engineer, Intern (Summer 2027) ",
-          "location": "Chicago",
-          "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002",
-          "updated_at": "2026-11-23T10:53:58-05:00",
-          "first_seen": "2026-07-25T12:02:17Z"
         }
       }
     },
     "datadog": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "8181440": {
           "title": "Applied Science Intern",
           "location": "Paris, France",
           "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440",
-          "updated_at": "2026-11-05T12:12:56-05:00",
-          "first_seen": "2026-09-08T14:54:08Z"
-        },
-        "8129799": {
-          "title": "IT Support Technician Intern",
-          "location": "Paris, France",
-          "url": "https://careers.datadoghq.com/detail/8129799/?gh_jid=8129799",
-          "updated_at": "2026-11-05T12:12:56-05:00",
+          "updated_at": "2026-12-04T09:55:19-05:00",
           "first_seen": "2026-09-08T14:54:08Z"
         },
         "8203657": {
@@ -1072,23 +1023,15 @@
       }
     },
     "flexport": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "walleye_capital": {
-      "last_checked": "2026-12-03T13:06:42Z",
-      "roles": {
-        "4676334006": {
-          "title": "Equity Volatility Quant Researcher Intern (Summer 2027)",
-          "location": "Miami, FL",
-          "url": "https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4676334006",
-          "updated_at": "2026-09-29T12:41:55-04:00",
-          "first_seen": "2026-09-22T15:25:42Z"
-        }
-      }
+      "last_checked": "2026-12-04T19:36:13Z",
+      "roles": {}
     },
     "binance_us": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "blackrock": {
@@ -1133,7 +1076,7 @@
       "roles": {}
     },
     "ellipsis_labs": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "02136b22-35b1-4b3d-8bef-567c3380a849": {
           "title": "Software Engineer - 2027 Interns",
@@ -1153,7 +1096,7 @@
       "roles": {}
     },
     "notion": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {
         "3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c": {
           "title": "Software Engineer Intern (Summer 2027)",
@@ -1190,19 +1133,19 @@
       "roles": {}
     },
     "phantom": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "plaid": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "polymarket": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "rain": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "raymond_james": {
@@ -1218,7 +1161,7 @@
       }
     },
     "replit": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-04T19:36:13Z",
       "roles": {}
     },
     "visa": {
