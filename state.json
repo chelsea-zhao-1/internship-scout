@@ -1,9 +1,9 @@
 {
-  "last_checked": "2026-12-04T19:36:21Z",
+  "last_checked": "2026-12-05T19:06:26Z",
   "last_status": "fetch_error",
   "sources": {
     "anduril": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "5261731007": {
           "title": "2027 Brand Marketing Intern",
@@ -306,13 +306,13 @@
       "roles": {}
     },
     "cloudflare": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "8383449": {
           "title": "People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)",
           "location": "In-Office",
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449",
-          "updated_at": "2026-12-04T14:24:15-05:00",
+          "updated_at": "2026-12-04T16:04:32-05:00",
           "first_seen": "2026-11-17T19:38:04Z"
         },
         "8274790": {
@@ -360,7 +360,7 @@
       }
     },
     "coinbase": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "8175363": {
           "title": "Acceleration Programs Intern",
@@ -481,19 +481,19 @@
           "updated_at": "2026-11-25T16:43:19-05:00",
           "first_seen": "2026-11-25T20:22:38Z"
         },
-        "8175873": {
-          "title": "Software Engineer Intern",
-          "location": "Hybrid - Singapore",
-          "url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873",
-          "updated_at": "2026-11-13T18:24:47-05:00",
-          "first_seen": "2026-10-22T15:47:26Z"
-        },
         "8168315": {
           "title": "Software Engineer Intern",
           "location": "Hybrid - San Francisco, CA",
           "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
           "updated_at": "2026-10-20T00:41:39-04:00",
           "first_seen": "2026-09-09T15:01:12Z"
+        },
+        "8175873": {
+          "title": "Software Engineer Intern",
+          "location": "Hybrid - Singapore",
+          "url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873",
+          "updated_at": "2026-11-13T18:24:47-05:00",
+          "first_seen": "2026-10-22T15:47:26Z"
         },
         "8376084": {
           "title": "Strategic Sourcing Intern",
@@ -519,23 +519,23 @@
       }
     },
     "disney": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "galaxy_digital": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "jane_street": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "kalshi": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "ramp": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "b39ceb08-a0a7-4f8b-a760-2fb88e209956": {
           "title": "Applied Scientist Intern",
@@ -582,7 +582,7 @@
       }
     },
     "robinhood": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "8417892": {
           "title": "Capital Markets Intern (Summer 2027)",
@@ -734,7 +734,7 @@
       }
     },
     "securitize": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "4514629009": {
           "title": "Product Intern",
@@ -746,20 +746,20 @@
       }
     },
     "stripe": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
-        "8194287": {
-          "title": "Data Analyst, Intern",
-          "location": "Toronto",
-          "url": "https://stripe.com/jobs/search?gh_jid=8194287",
-          "updated_at": "2026-11-19T12:10:05-05:00",
-          "first_seen": "2026-10-01T17:16:38Z"
-        },
         "8194291": {
           "title": "Data Analyst, Intern",
           "location": "New York, Seattle, South San Francisco HQ",
           "url": "https://stripe.com/jobs/search?gh_jid=8194291",
           "updated_at": "2026-11-19T12:12:26-05:00",
+          "first_seen": "2026-10-01T17:16:38Z"
+        },
+        "8194287": {
+          "title": "Data Analyst, Intern",
+          "location": "Toronto",
+          "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+          "updated_at": "2026-11-19T12:10:05-05:00",
           "first_seen": "2026-10-01T17:16:38Z"
         },
         "8186442": {
@@ -811,18 +811,18 @@
           "updated_at": "2026-11-19T12:12:26-05:00",
           "first_seen": "2026-11-11T18:23:23Z"
         },
-        "8328662": {
-          "title": "PhD Machine Learning Engineer, Intern",
-          "location": "San Francisco, New York City, Seattle",
-          "url": "https://stripe.com/jobs/search?gh_jid=8328662",
-          "updated_at": "2026-11-19T12:12:30-05:00",
-          "first_seen": "2026-10-30T16:56:44Z"
-        },
         "8328664": {
           "title": "PhD Machine Learning Engineer, Intern",
           "location": "Toronto",
           "url": "https://stripe.com/jobs/search?gh_jid=8328664",
           "updated_at": "2026-11-19T12:10:19-05:00",
+          "first_seen": "2026-10-30T16:56:44Z"
+        },
+        "8328662": {
+          "title": "PhD Machine Learning Engineer, Intern",
+          "location": "San Francisco, New York City, Seattle",
+          "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+          "updated_at": "2026-11-19T12:12:30-05:00",
           "first_seen": "2026-10-30T16:56:44Z"
         },
         "8332681": {
@@ -884,7 +884,7 @@
       }
     },
     "worldquant": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "4069460006": {
           "title": "Data Science Intern",
@@ -903,7 +903,7 @@
       }
     },
     "airbnb": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "8376045": {
           "title": "Brand Marketing Intern, France",
@@ -971,7 +971,7 @@
       }
     },
     "aquatic_capital_management": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "8489186002": {
           "title": "Quantitative Researcher, Intern (Summer 2027) ",
@@ -983,7 +983,7 @@
       }
     },
     "datadog": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "8181440": {
           "title": "Applied Science Intern",
@@ -1006,32 +1006,32 @@
           "updated_at": "2026-11-30T10:23:01-05:00",
           "first_seen": "2026-11-30T23:55:32Z"
         },
-        "8114161": {
-          "title": "Software Engineering Intern",
-          "location": "Madrid, Spain",
-          "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-          "updated_at": "2026-11-05T12:12:56-05:00",
-          "first_seen": "2026-09-08T14:54:08Z"
-        },
         "8114186": {
           "title": "Software Engineering Intern",
           "location": "Paris, France",
           "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
           "updated_at": "2026-11-05T12:12:56-05:00",
           "first_seen": "2026-09-08T14:54:08Z"
+        },
+        "8114161": {
+          "title": "Software Engineering Intern",
+          "location": "Madrid, Spain",
+          "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+          "updated_at": "2026-11-05T12:12:56-05:00",
+          "first_seen": "2026-09-08T14:54:08Z"
         }
       }
     },
     "flexport": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "walleye_capital": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "binance_us": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "blackrock": {
@@ -1072,11 +1072,11 @@
       "roles": {}
     },
     "copart": {
-      "last_checked": "2026-12-03T13:06:42Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "ellipsis_labs": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "02136b22-35b1-4b3d-8bef-567c3380a849": {
           "title": "Software Engineer - 2027 Interns",
@@ -1096,7 +1096,7 @@
       "roles": {}
     },
     "notion": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {
         "3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c": {
           "title": "Software Engineer Intern (Summer 2027)",
@@ -1133,35 +1133,27 @@
       "roles": {}
     },
     "phantom": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "plaid": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "polymarket": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "rain": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "raymond_james": {
-      "last_checked": "2026-11-30T23:55:32Z",
-      "roles": {
-        "/job/Saint-Petersburg-Florida---United-States/XMLNAME-2027-MBA-Internship--Assistant-to-the-Chair--Executive-Strategy-Program--St-Petersburg--FL-_R-0013364": {
-          "title": "2027 MBA Internship: Assistant to the Chair, Executive Strategy Program (St. Petersburg, FL)",
-          "location": "Unknown",
-          "url": "https://raymondjames.wd1.myworkdayjobs.com/en-US/RaymondJamesEarlyCareers/job/Saint-Petersburg-Florida---United-States/XMLNAME-2027-MBA-Internship--Assistant-to-the-Chair--Executive-Strategy-Program--St-Petersburg--FL-_R-0013364",
-          "updated_at": "Posted 30+ Days Ago",
-          "first_seen": "2026-10-27T16:12:36Z"
-        }
-      }
+      "last_checked": "2026-12-05T19:06:16Z",
+      "roles": {}
     },
     "replit": {
-      "last_checked": "2026-12-04T19:36:13Z",
+      "last_checked": "2026-12-05T19:06:16Z",
       "roles": {}
     },
     "visa": {
