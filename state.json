@@ -1,9 +1,9 @@
 {
-  "last_checked": "2026-12-10T01:17:33Z",
+  "last_checked": "2026-12-11T04:09:36Z",
   "last_status": "fetch_error",
   "sources": {
     "anduril": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "5261731007": {
           "title": "2027 Brand Marketing Intern",
@@ -224,9 +224,9 @@
         },
         "5255827007": {
           "title": "2027 Supply Chain Intern",
-          "location": "Costa Mesa, California, United States; Fort Collins, Colorado, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States; Waltham, Massachusetts, United States",
+          "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States; Waltham, Massachusetts, United States",
           "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007",
-          "updated_at": "2026-12-03T13:44:45-05:00",
+          "updated_at": "2026-12-10T15:17:49-05:00",
           "first_seen": "2026-10-03T15:03:10Z"
         },
         "5257690007": {
@@ -306,7 +306,7 @@
       "roles": {}
     },
     "cloudflare": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "8383449": {
           "title": "People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)",
@@ -360,7 +360,7 @@
       }
     },
     "coinbase": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "8175363": {
           "title": "Acceleration Programs Intern",
@@ -460,13 +460,6 @@
           "updated_at": "2026-11-26T10:17:06-05:00",
           "first_seen": "2026-10-01T17:16:38Z"
         },
-        "8175339": {
-          "title": "Product Design Intern",
-          "location": "Hybrid - San Francisco, CA",
-          "url": "https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339",
-          "updated_at": "2026-10-30T10:48:27-04:00",
-          "first_seen": "2026-09-09T15:01:12Z"
-        },
         "8187551": {
           "title": "Sales Intern",
           "location": "Hybrid - New York, NY",
@@ -512,23 +505,23 @@
       }
     },
     "disney": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "galaxy_digital": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "jane_street": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "kalshi": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "ramp": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "b39ceb08-a0a7-4f8b-a760-2fb88e209956": {
           "title": "Applied Scientist Intern",
@@ -575,7 +568,7 @@
       }
     },
     "robinhood": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "8417892": {
           "title": "Capital Markets Intern (Summer 2027)",
@@ -625,6 +618,13 @@
           "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
           "updated_at": "2026-12-01T03:00:35-05:00",
           "first_seen": "2026-12-02T08:29:12Z"
+        },
+        "8193710": {
+          "title": "Crypto Partnership Intern (Summer 2027)",
+          "location": "New York, NY",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710",
+          "updated_at": "2026-12-10T18:31:32-05:00",
+          "first_seen": "2026-12-11T04:09:25Z"
         },
         "8421861": {
           "title": "Enterprise Risk Management Intern (Summer 2027)",
@@ -727,7 +727,7 @@
       }
     },
     "securitize": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "4514629009": {
           "title": "Product Intern",
@@ -739,7 +739,7 @@
       }
     },
     "stripe": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "8194291": {
           "title": "Data Analyst, Intern",
@@ -804,13 +804,6 @@
           "updated_at": "2026-11-19T12:12:26-05:00",
           "first_seen": "2026-11-11T18:23:23Z"
         },
-        "8328664": {
-          "title": "PhD Machine Learning Engineer, Intern",
-          "location": "Toronto",
-          "url": "https://stripe.com/jobs/search?gh_jid=8328664",
-          "updated_at": "2026-11-19T12:10:19-05:00",
-          "first_seen": "2026-10-30T16:56:44Z"
-        },
         "8328662": {
           "title": "PhD Machine Learning Engineer, Intern",
           "location": "San Francisco, New York City, Seattle",
@@ -818,12 +811,12 @@
           "updated_at": "2026-11-19T12:12:30-05:00",
           "first_seen": "2026-10-30T16:56:44Z"
         },
-        "8332683": {
-          "title": "Product Design Intern",
+        "8328664": {
+          "title": "PhD Machine Learning Engineer, Intern",
           "location": "Toronto",
-          "url": "https://stripe.com/jobs/search?gh_jid=8332683",
-          "updated_at": "2026-11-19T12:10:20-05:00",
-          "first_seen": "2026-11-06T17:48:29Z"
+          "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+          "updated_at": "2026-11-19T12:10:19-05:00",
+          "first_seen": "2026-10-30T16:56:44Z"
         },
         "8332681": {
           "title": "Product Design Intern",
@@ -832,12 +825,12 @@
           "updated_at": "2026-11-23T16:33:57-05:00",
           "first_seen": "2026-11-06T17:48:29Z"
         },
-        "8130883": {
-          "title": "Software Engineer, Intern",
-          "location": "Singapore",
-          "url": "https://stripe.com/jobs/search?gh_jid=8130883",
-          "updated_at": "2026-11-19T12:09:59-05:00",
-          "first_seen": "2026-09-07T16:17:14Z"
+        "8332683": {
+          "title": "Product Design Intern",
+          "location": "Toronto",
+          "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+          "updated_at": "2026-11-19T12:10:20-05:00",
+          "first_seen": "2026-11-06T17:48:29Z"
         },
         "8130867": {
           "title": "Software Engineer, Intern",
@@ -846,10 +839,24 @@
           "updated_at": "2026-11-19T12:09:59-05:00",
           "first_seen": "2026-09-01T15:23:21Z"
         },
+        "8130883": {
+          "title": "Software Engineer, Intern",
+          "location": "Singapore",
+          "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+          "updated_at": "2026-11-19T12:09:59-05:00",
+          "first_seen": "2026-09-07T16:17:14Z"
+        },
         "8130807": {
           "title": "Software Engineer, Intern ",
           "location": "Bucharest",
           "url": "https://stripe.com/jobs/search?gh_jid=8130807",
+          "updated_at": "2026-11-19T12:09:59-05:00",
+          "first_seen": "2026-09-01T15:23:21Z"
+        },
+        "8130805": {
+          "title": "Software Engineer, Intern (Summer)",
+          "location": "Toronto",
+          "url": "https://stripe.com/jobs/search?gh_jid=8130805",
           "updated_at": "2026-11-19T12:09:59-05:00",
           "first_seen": "2026-09-01T15:23:21Z"
         },
@@ -858,13 +865,6 @@
           "location": "San Francisco, Seattle, New York City",
           "url": "https://stripe.com/jobs/search?gh_jid=8128745",
           "updated_at": "2026-11-19T12:12:23-05:00",
-          "first_seen": "2026-09-01T15:23:21Z"
-        },
-        "8130805": {
-          "title": "Software Engineer, Intern (Summer)",
-          "location": "Toronto",
-          "url": "https://stripe.com/jobs/search?gh_jid=8130805",
-          "updated_at": "2026-11-19T12:09:59-05:00",
           "first_seen": "2026-09-01T15:23:21Z"
         },
         "8097801": {
@@ -877,7 +877,7 @@
       }
     },
     "worldquant": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "4069460006": {
           "title": "Data Science Intern",
@@ -896,7 +896,7 @@
       }
     },
     "airbnb": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "8376045": {
           "title": "Brand Marketing Intern, France",
@@ -964,11 +964,11 @@
       }
     },
     "aquatic_capital_management": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "datadog": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "8181440": {
           "title": "Applied Science Intern",
@@ -991,32 +991,32 @@
           "updated_at": "2026-11-30T10:23:01-05:00",
           "first_seen": "2026-11-30T23:55:32Z"
         },
-        "8114161": {
-          "title": "Software Engineering Intern",
-          "location": "Madrid, Spain",
-          "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-          "updated_at": "2026-11-05T12:12:56-05:00",
-          "first_seen": "2026-09-08T14:54:08Z"
-        },
         "8114186": {
           "title": "Software Engineering Intern",
           "location": "Paris, France",
           "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
           "updated_at": "2026-11-05T12:12:56-05:00",
           "first_seen": "2026-09-08T14:54:08Z"
+        },
+        "8114161": {
+          "title": "Software Engineering Intern",
+          "location": "Madrid, Spain",
+          "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+          "updated_at": "2026-11-05T12:12:56-05:00",
+          "first_seen": "2026-09-08T14:54:08Z"
         }
       }
     },
     "flexport": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "walleye_capital": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "binance_us": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "blackrock": {
@@ -1057,11 +1057,11 @@
       "roles": {}
     },
     "copart": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "ellipsis_labs": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "02136b22-35b1-4b3d-8bef-567c3380a849": {
           "title": "Software Engineer - 2027 Interns",
@@ -1081,7 +1081,7 @@
       "roles": {}
     },
     "notion": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {
         "3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c": {
           "title": "Software Engineer Intern (Summer 2027)",
@@ -1118,19 +1118,19 @@
       "roles": {}
     },
     "phantom": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "plaid": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "polymarket": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "rain": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "raymond_james": {
@@ -1138,7 +1138,7 @@
       "roles": {}
     },
     "replit": {
-      "last_checked": "2026-12-10T01:17:23Z",
+      "last_checked": "2026-12-11T04:09:25Z",
       "roles": {}
     },
     "visa": {
